@@ -1,0 +1,33 @@
+<CodeBlock language="gitignore" editable>
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+Environment variables and secrets
+.env
+.env.*
+!.env.example
+Node
+node_modules/
+.next/
+out/
+dist/
+IDE
+.vscode/
+.idea/
+OS
+.DS_Store
+Thumbs.db
+Logs
+*.log
+Test and coverage output
+coverage/
+</CodeBlock>
